@@ -18,7 +18,7 @@
 
 ### GIF動画の埋め込み
 
-[miyamo\-notebook/KujiraAnimation\.gif at master · dmiyamo3/miyamo\-notebook](https://github.com/dmiyamo3/miyamo-notebook/blob/master/images/KujiraAnimation.gif)
+![miyamo\-notebook/KujiraAnimation\.gif at master · dmiyamo3/miyamo\-notebook](https://github.com/dmiyamo3/miyamo-notebook/blob/master/images/KujiraAnimation.gif)
 
 ## コードと引用
 ### コード
