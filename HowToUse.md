@@ -11,10 +11,10 @@
 ## 画像サイズの指定
 
 ```
-<img src="https://github.com/dmiyamo3/miyamo-notebook/blob/master/images/miyamo.jpg" width="240">
+<img src="https://github.com/dmiyamo3/miyamo-notebook/blob/master/images/KujiraHuman.PNG" width="240">
 ```
 
-<img src="https://github.com/dmiyamo3/miyamo-notebook/blob/master/images/miyamo.jpg" width="240">
+<img src="https://github.com/dmiyamo3/miyamo-notebook/blob/master/images/KujiraHuman.PNG" width="240">
 
 # コードと引用
 ## コード
