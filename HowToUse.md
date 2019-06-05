@@ -28,6 +28,8 @@
 ```
 <img src="https://github.com/dmiyamo3/miyamo-notebook/blob/master/images/KujiraAnimation.gif" width="240">
 
+### 動画のGIF化
+mp4 -> GIF : [MP4 to GIF Online \(100% Free\) Converter — mp4togif\.online](https://mp4togif.online/)
 
 
 ## コードと引用
