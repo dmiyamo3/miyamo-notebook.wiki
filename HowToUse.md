@@ -1,4 +1,4 @@
-## 画像の埋め込み
+## 画像・動画の埋め込み
 
 ### 画像サイズの変更なし
 
@@ -16,13 +16,13 @@
 
 <img src="https://github.com/dmiyamo3/miyamo-notebook/blob/master/images/KujiraHuman.PNG" width="240">
 
-### GIF動画の埋め込み
+### GIF動画（サイズ変更なし）
 ```
 ![KujiraAnimation](https://github.com/dmiyamo3/miyamo-notebook/blob/master/images/KujiraAnimation.gif)
 ```
 ![KujiraAnimation](https://github.com/dmiyamo3/miyamo-notebook/blob/master/images/KujiraAnimation.gif)
 
-### GIF動画の埋め込み サイズ指定
+### GIF動画（サイズ指定）
 ```
 <img src="https://github.com/dmiyamo3/miyamo-notebook/blob/master/images/KujiraAnimation.gif" width="240">
 ```
