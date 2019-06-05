@@ -17,8 +17,18 @@
 <img src="https://github.com/dmiyamo3/miyamo-notebook/blob/master/images/KujiraHuman.PNG" width="240">
 
 ### GIF動画の埋め込み
+```
+![KujiraAnimation](https://github.com/dmiyamo3/miyamo-notebook/blob/master/images/KujiraAnimation.gif)
+```
+![KujiraAnimation](https://github.com/dmiyamo3/miyamo-notebook/blob/master/images/KujiraAnimation.gif)
 
-![miyamo\-notebook/KujiraAnimation\.gif at master · dmiyamo3/miyamo\-notebook](https://github.com/dmiyamo3/miyamo-notebook/blob/master/images/KujiraAnimation.gif)
+### GIF動画の埋め込み サイズ指定
+```
+<img src="https://github.com/dmiyamo3/miyamo-notebook/blob/master/images/KujiraAnimation.gif" width="240">
+```
+<img src="https://github.com/dmiyamo3/miyamo-notebook/blob/master/images/KujiraAnimation.gif" width="240">
+
+
 
 ## コードと引用
 ### コード
