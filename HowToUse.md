@@ -36,12 +36,12 @@ mp4 -> GIF : [MP4 to GIF Online \(100% Free\) Converter — mp4togif\.online](ht
 ### コード
 ```
     ```
-    print(Hello, world!)
+    print("Hello, world!")
     ```
 ```
 
 ```
-print(Hello, world!)
+print("Hello, world!")
 ```
 
 ### 引用
