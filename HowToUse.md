@@ -16,6 +16,10 @@
 
 <img src="https://github.com/dmiyamo3/miyamo-notebook/blob/master/images/KujiraHuman.PNG" width="240">
 
+### GIF動画の埋め込み
+
+[miyamo\-notebook/KujiraAnimation\.gif at master · dmiyamo3/miyamo\-notebook](https://github.com/dmiyamo3/miyamo-notebook/blob/master/images/KujiraAnimation.gif)
+
 ## コードと引用
 ### コード
 ```
