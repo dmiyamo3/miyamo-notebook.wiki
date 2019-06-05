@@ -62,4 +62,15 @@ print(Hello, world!)
 
 ### 番号付き
 ```
+1. test
+1. test
+    1. test
+    1. test
+1. test
 ```
+
+1. test
+1. test
+    1. test
+    1. test
+1. test
