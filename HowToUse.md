@@ -1,6 +1,6 @@
-# 画像の埋め込み
+## 画像の埋め込み
 
-## 画像サイズの変更なし
+### 画像サイズの変更なし
 
 ```
 ![画像の説明](https://github.com/dmiyamo3/miyamo-notebook/blob/master/images/KujiraHuman.PNG)
@@ -8,7 +8,7 @@
 
 ![画像の説明](https://github.com/dmiyamo3/miyamo-notebook/blob/master/images/KujiraHuman.PNG)
 
-## 画像サイズの指定
+### 画像サイズの指定
 
 ```
 <img src="https://github.com/dmiyamo3/miyamo-notebook/blob/master/images/KujiraHuman.PNG" width="240">
@@ -16,8 +16,8 @@
 
 <img src="https://github.com/dmiyamo3/miyamo-notebook/blob/master/images/KujiraHuman.PNG" width="240">
 
-# コードと引用
-## コード
+## コードと引用
+### コード
 ```
     ```
     print(Hello, world!)
@@ -28,7 +28,7 @@
 print(Hello, world!)
 ```
 
-## 引用
+### 引用
 
 ```
 >　引用
@@ -36,7 +36,7 @@ print(Hello, world!)
 
 > 引用
 
-### リンク
+## リンク
 
 ```
 [Home · dmiyamo3/miyamo\-notebook Wiki](https://github.com/dmiyamo3/miyamo-notebook/wiki)
