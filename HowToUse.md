@@ -13,5 +13,5 @@
 
 > \<img src="https://github.com/dmiyamo3/miyamo-notebook/blob/master/images/miyamo.jpg" width="320">
 
-<img src="https://github.com/dmiyamo3/miyamo-notebook/blob/master/images/miyamo.jpg" width="320">
+<img src="https://github.com/dmiyamo3/miyamo-notebook/blob/master/images/miyamo.jpg" width="240">
 
