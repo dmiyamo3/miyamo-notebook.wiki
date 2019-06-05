@@ -35,3 +35,11 @@ print(Hello, world!)
 ```
 
 > 引用
+
+### リンク
+
+```
+[Home · dmiyamo3/miyamo\-notebook Wiki](https://github.com/dmiyamo3/miyamo-notebook/wiki)
+```
+
+[Home · dmiyamo3/miyamo\-notebook Wiki](https://github.com/dmiyamo3/miyamo-notebook/wiki)
