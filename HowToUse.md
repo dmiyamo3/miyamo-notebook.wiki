@@ -43,3 +43,21 @@ print(Hello, world!)
 ```
 
 [Home · dmiyamo3/miyamo\-notebook Wiki](https://github.com/dmiyamo3/miyamo-notebook/wiki)
+
+## リスト
+
+### 箇条書き
+```
+ - test
+        - test
+ - test
+
+```
+
+ - test
+        - test
+ - test
+
+### 番号付き
+```
+```
