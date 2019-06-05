@@ -2,7 +2,9 @@
 
 ## 画像サイズの変更なし
 
-> \![画像の説明]\(https://github.com/dmiyamo3/miyamo-notebook/blob/master/images/miyamo.jpg)
+```
+![画像の説明]\(https://github.com/dmiyamo3/miyamo-notebook/blob/master/images/miyamo.jpg)
+```
 
 ![画像の説明](https://github.com/dmiyamo3/miyamo-notebook/blob/master/images/miyamo.jpg)
 
