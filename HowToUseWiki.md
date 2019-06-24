@@ -93,10 +93,10 @@ print("Hello, world!")
 
 ## 表
 ```
-| left | center | right |
-|:---|:---:|---:|
-|test|test|test|
+| left | center | right | normal
+:---|:---:|---:|---
+test|test|test|test
 ```
-| left | center | right |
-:---|:---:|---:
-|test|test|test|
+| left | center | right | normal
+:---|:---:|---:|---
+test|test|test|test
