@@ -92,6 +92,11 @@ print("Hello, world!")
 1. test
 
 ## 表
+```
+| left | center | right |
+|:---|:---:|---:|
+|test|test|test|
+```
 | left | center | right |
 |:---|:---:|---:|
 |test|test|test|
