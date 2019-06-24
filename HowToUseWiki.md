@@ -98,5 +98,5 @@ print("Hello, world!")
 |test|test|test|
 ```
 | left | center | right |
-|:---|:---:|---:|
+:---|:---:|---:
 |test|test|test|
